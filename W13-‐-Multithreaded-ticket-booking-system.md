@@ -14,4 +14,4 @@
   4. Use a mutex to synchronize access to the shared resource to avoid data races when booking a seat. 
   5. Inspect the test file to get familiar on how multiple threads get initialised in parallel to book a given number of seats.
 
-![image](https://github.com/user-attachments/assets/ef94185f-8276-4244-bc20-65ba3a4b4900)
+![355133710-ef94185f-8276-4244-bc20-65ba3a4b4900](https://github.com/user-attachments/assets/1ba3d230-b0b4-47ce-b0c0-85f0f2714176)
