@@ -49,4 +49,5 @@ You are tasked with creating a C++ program that demonstrates function overloadin
     - `int calculate(int a, int b)`: This version should return the sum of two integers.
     - `double calculate(double a, double b)`: This version should return the product of two double-precision floating-point numbers.
     - `int calculate(int a, int b, int c)`: This version should return the result of subtracting c from the product of a and b.
+
 ![382737954-fd07343d-b036-4c8a-8f51-365dcd122452](https://github.com/user-attachments/assets/6b8cb0ad-1412-4f67-98f6-e2465af4646e)
