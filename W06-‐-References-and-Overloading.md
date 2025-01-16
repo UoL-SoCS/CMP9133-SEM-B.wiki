@@ -8,7 +8,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join the sixth workshop at the dedicated [LINK]() 💻
+Join the sixth workshop at the dedicated [LINK](https://classroom.github.com/a/-aPERuUV) 💻
 
 ## Task 1: Swap function with references
 
