@@ -8,7 +8,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join the second workshop at the dedicated [LINK]() 💻
+Join the second workshop at the dedicated [LINK](https://classroom.github.com/a/pjHk6Vdd) 💻
 
 ## Task1 🔢
 Modify the `factorial.hpp` file for computing the factorial of a given number.
