@@ -3,7 +3,7 @@
 
 #### <div align="center">    University of Lincoln
 
-School of Computer Science
+School of Engineering and Physical Sciences
 
 CMP9133 – Programming Principles</div>
 
