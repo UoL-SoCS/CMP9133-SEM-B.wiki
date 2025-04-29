@@ -1,7 +1,14 @@
 # CMP9133 - Workshop 12
 
 
-#### <div align="center">    University of Lincoln</br> School of Engineering and Physical Sciences</br> CMP9133 – Programming Principles</br> </div>
+#### <div align="center">    University of Lincoln</br>
+School of Engineering and Physical Sciences</br> 
+
+CMP9133 – Programming Principles</br> </div>
+
+## Landing page
+
+Join workshop 12 at the dedicated [LINK]() 💻
 
 
 ## Task 1 (assessed): TCP Socket - Compute Statistics on Number List
