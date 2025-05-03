@@ -8,7 +8,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join workshop 13 at the dedicated [LINK](https://classroom.github.com/a/7krJnyyx) 💻
+Join workshop 13 at the dedicated [LINK](https://classroom.github.com/a/AmUvCGlX) 💻
 
 
 ## Task: Implement a multithreaded program to simulate a ticket booking system using mutex.
