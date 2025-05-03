@@ -1,7 +1,14 @@
 # CMP9133 - Workshop 13
 
 
-#### <div align="center">    University of Lincoln</br> School of Engineering and Physical Sciences </br> CMP9133 – Programming Principles</br> </div>
+#### <div align="center">    University of Lincoln</br>
+School of Engineering and Physical Sciences</br> 
+
+CMP9133 – Programming Principles</br> </div>
+
+## Landing page
+
+Join workshop 13 at the dedicated [LINK](https://classroom.github.com/a/7krJnyyx) 💻
 
 
 ## Task: Implement a multithreaded program to simulate a ticket booking system using mutex.
