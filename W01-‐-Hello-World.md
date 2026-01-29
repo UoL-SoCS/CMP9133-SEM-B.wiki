@@ -17,7 +17,7 @@ Having said so, please fill this [form](https://forms.office.com/e/wGuGDguCpA) b
 
 ## Task2: Setup coding environment
 
-  1. Access the Workshop environment at the following [link](https://classroom.github.com/a/By16Wsrx).
+  1. Access the Workshop environment at the following [link](https://classroom.github.com/a/Dnz33AXJ).
      You will be greeted by the following message, and you need to accept the assignment.
 ![371562189-6ab82a3b-df2a-4853-bb63-e576572d5a3d](https://github.com/user-attachments/assets/941e79cd-030f-461c-bfad-e98071749874)
 
