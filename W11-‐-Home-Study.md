@@ -8,7 +8,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join workshop 11 at the dedicated [LINK](https://classroom.github.com/a/0k5rxxRJ) 💻
+Join workshop 11 at the dedicated [LINK](https://classroom.github.com/a/5L9dgg1a) 💻
 
 
 ## Task 1: Implement a multi-threaded program to calculate the factorial of a given number.
