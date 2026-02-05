@@ -8,7 +8,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join workshop 8 at the dedicated [LINK](https://classroom.github.com/a/481kbvEB) 💻
+Join workshop 8 at the dedicated [LINK](https://classroom.github.com/a/Lh7zRhHi) 💻
 
 
 ## Task 1: Implement a Geometric Shapes Hierarchy
